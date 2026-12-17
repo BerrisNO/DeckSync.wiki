@@ -1,1 +1,1 @@
-© 2026 BerrisNO. DeckSync is sold through the Elgato Marketplace.
+DeckSync is free and open source (MIT). © 2026 Berris.

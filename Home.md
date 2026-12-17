@@ -6,7 +6,7 @@ DeckSync is a plugin for the Elgato Stream Deck app. Connect two or more Stream 
 
 ## Get DeckSync
 
-DeckSync is available on the [Elgato Marketplace](https://marketplace.elgato.com). Search for **DeckSync** in the Stream Deck app's Marketplace and click Install.
+DeckSync is free and open source (MIT). Download `app.decksync.streamDeckPlugin` from the [latest release](https://github.com/BerrisNO/DeckSync/releases/latest) and double-click it. The source is in [the repository](https://github.com/BerrisNO/DeckSync).
 
 ## Documentation
 
@@ -84,4 +84,4 @@ DeckSync runs entirely on your computer. It makes no network requests and collec
 
 ---
 
-© 2026 BerrisNO. DeckSync is sold through the Elgato Marketplace. All rights reserved.
+DeckSync is free and open source, under the MIT licence. © 2026 Berris.

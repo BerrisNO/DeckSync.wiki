@@ -1,7 +1,10 @@
-**From the Elgato Marketplace**
+DeckSync needs the Stream Deck app 7.1 or newer, on Windows 10 or newer or macOS 12 or newer.
 
-1. Open the Stream Deck app and click the Marketplace icon, or go to marketplace.elgato.com.
-2. Search for **DeckSync** and click **Install**. The Stream Deck app installs it and the DeckSync category appears in the actions list on the right.
+1. Download `app.decksync.streamDeckPlugin` from the [latest release](https://github.com/BerrisNO/DeckSync/releases/latest) on GitHub. It is the same file for Windows and macOS.
+2. Double-click the file. The Stream Deck app asks whether to install the plugin; confirm. The DeckSync category appears in the actions list on the right.
+3. If the app does not react, make sure it is running, then try again.
+
+To update, download the new release and double-click it the same way.
 
 **After the install**
 
